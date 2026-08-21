@@ -1,0 +1,26 @@
+name: release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build module zip
+        run: |
+          zip -r "hide-virt-apex-su-${GITHUB_REF_NAME}.zip" \
+            module.prop service.sh customize.sh README.md LICENSE
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: hide-virt-apex-su-${{ github.ref_name }}.zip
+          body_path: CHANGELOG.md

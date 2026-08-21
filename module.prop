@@ -1,0 +1,7 @@
+id=hide_virt_su
+name=Hide virt-apex su
+version=v1.0.0
+versionCode=1
+author=serkenn
+description=Detaches the tmpfs that temporary-root exploits stack over /apex/com.android.virt/bin (it contains nothing but a su binary) from the zygote mount namespaces, restoring the real APEX bin. That directory is on every app's PATH, so PATH-scanning root checks find su instantly.
+updateJson=https://raw.githubusercontent.com/serkenn/hide-virt-apex-su/main/update.json

@@ -1,4 +1,4 @@
-id=hide_virt_su
+id=hide-virt-apex-su
 name=Hide virt-apex su
 version=v1.0.0
 versionCode=1

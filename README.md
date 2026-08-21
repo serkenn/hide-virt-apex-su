@@ -55,7 +55,7 @@ Detaching the mount needs nothing from the kernel.
 ## Install
 
 Flash the zip from [Releases](../../releases) in the KernelSU / Magisk manager, or drop
-the files into `/data/adb/modules/hide_virt_su/` by hand.
+the files into `/data/adb/modules/hide-virt-apex-su/` by hand.
 
 If your root came from an exploit that does not survive a reboot, use the manager's
 **soft reboot** rather than a full one after installing.
@@ -72,7 +72,7 @@ crosvm  crosvm_vu_fs  crosvm_vu_snd  early_virtmgr  fd_server
 vfio_handler  virtmgr  virtualizationservice  vm  vmnic
 ```
 
-`/data/adb/modules/hide_virt_su/last_run.log` records what the last run did.
+`/data/adb/modules/hide-virt-apex-su/last_run.log` records what the last run did.
 
 ## 日本語
 
